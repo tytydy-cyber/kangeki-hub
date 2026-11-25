@@ -1,60 +1,12 @@
 {
-  "generatedAt": "2026-11-13",
+  "generatedAt": "2026-11-25",
   "items": [
-    {
-      "eventIds": [
-        "cgqjgp9m68s6ab9n6pi38b9kchj3ib9o6os62bb5cos62p9nc5ij4oj2c8@google.com"
-      ],
-      "title": "庭劇団ペニノ「埋火（うずみび）」",
-      "checkedAt": "2026-11-13",
-      "stages": [
-        {
-          "label": "KAme先行",
-          "opensAt": "2026-09-05",
-          "url": "https://www.kaat.jp/d/uzumibi"
-        },
-        {
-          "label": "一般",
-          "opensAt": "2026-09-19",
-          "url": "https://www.kaat.jp/d/uzumibi",
-          "closesAt": "2026-11-11T23:59:00+09:00"
-        }
-      ]
-    },
-    {
-      "eventIds": [
-        "tfl62v7lgarb94mufkeudg181s@google.com"
-      ],
-      "title": "テアトル・オン・デマンド「季節のあとで」",
-      "checkedAt": "2026-11-13",
-      "stages": [
-        {
-          "label": "一般",
-          "opensAt": "2026-09-20T10:00:00+09:00",
-          "url": "https://tiget.net/events/511471"
-        }
-      ]
-    },
-    {
-      "eventIds": [
-        "1bstku4f7geb3g1smvq584372k@google.com"
-      ],
-      "title": "ぺぺぺの会『破恩 -pa-own-』東京公演",
-      "checkedAt": "2026-11-13",
-      "stages": [
-        {
-          "label": "一般",
-          "opensAt": "2026-09-01T10:00:00+09:00",
-          "url": "https://pepepe.corich.co/pa-own-tokyo/common"
-        }
-      ]
-    },
     {
       "eventIds": [
         "r1ppfv3b5ds8olat63ltf8uong@google.com"
       ],
       "title": "深海洋燈「KID〜キッド〜」",
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-25",
       "stages": [
         {
           "label": "一般",
@@ -68,7 +20,7 @@
         "cnunrk6vpdh84um6oc795uqtps@google.com"
       ],
       "title": "ももちの世界#12『小さい音/大きな光』",
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-25",
       "stages": [
         {
           "label": "一般",
@@ -82,7 +34,7 @@
         "evn85s6dn0qes46ka0419v2hj0@google.com"
       ],
       "title": "優しい劇団「データラメッチを抱きしめる」名古屋公演",
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-25",
       "stages": [
         {
           "label": "一般",
@@ -97,7 +49,7 @@
         "f4ch1ledankuhpjcmc3vdolbig@google.com"
       ],
       "title": "ティーファクトリー『AOI』『六号室』",
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-25",
       "stages": [
         {
           "label": "一般",
