@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25",
+  "generatedAt": "2026-11-28",
   "items": [
     {
       "id": "ypam-2027-program",
@@ -23,10 +23,10 @@
       "url": "https://note.com/kryuutai/m/mf908c9be37ce",
       "matchCompanies": [],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "要再確認",
-        "summary": "公式マガジンと検索結果で11月の月例記事を確認。12月記事の掲載は確認できず、11月記事の本文も直接開けなかったため掲載候補の照合は保留。",
-        "url": "https://note.com/kryuutai/n/nfeb7b3021b3d"
+        "summary": "公式APIをWebで取得できず、公式マガジン一覧と検索から今月の記事本文を特定できないため、掲載候補の照合は保留。",
+        "url": "https://note.com/kryuutai/m/mf908c9be37ce"
       }
     },
     {
@@ -37,9 +37,9 @@
       "url": "https://ameblo.jp/karagumi/",
       "matchCompanies": ["唐組"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "次回未確認",
-        "summary": "公式サイトの最新公演情報は秋公演『虹屋敷』。登録済み日程は11月2日までで、次回公演の告知は見当たらない。",
+        "summary": "公式サイトの最新公演情報は秋公演『虹屋敷』。カレンダー登録の日程は11月初旬までで、次回公演は未発表。",
         "url": "https://karagumi.or.jp/"
       }
     },
@@ -51,9 +51,9 @@
       "url": "https://autumnmeteorite.jp/ja/2026/",
       "matchTitles": ["秋の隕石"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "次回未確認",
-        "summary": "公式サイトで2026年東京会期が11月3日まで、11月4日に閉幕したことを確認。次回開催の告知はない。",
+        "summary": "公式サイトで2026年東京会期が11月3日までと確認。次回開催・ラインアップの告知は見当たらない。",
         "url": "https://autumnmeteorite.jp/ja/"
       }
     },
@@ -65,9 +65,9 @@
       "url": "https://x.com/kabukicho_tmo",
       "matchTitles": ["歌舞伎超祭"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "次回未確認",
-        "summary": "主催側のお知らせを確認。11月開催の歌舞伎超祭の続報や次回開催は見当たらない。",
+        "summary": "主催者のお知らせを確認。別イベントの告知はあるが、歌舞伎超祭の次回開催は見当たらない。",
         "url": "https://www.d-kabukicho.com/news/"
       }
     },
@@ -79,9 +79,9 @@
       "url": "https://www.benten-kabukicho.com/",
       "matchTitles": ["BENTEN", "歌舞伎町アートナイト"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "次回未確認",
-        "summary": "公式サイトで確認できるのは2025年11月開催分。2026年以降の開催情報は掲載されていない。",
+        "summary": "公式サイトに掲載されているのは2025年11月開催分。2026年以降の開催情報は確認できない。",
         "url": "https://www.benten-kabukicho.com/"
       }
     },
@@ -94,9 +94,9 @@
       "matchCompanies": ["仕立て屋のサーカス"],
       "matchTitles": ["仕立て屋のサーカス"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "次回未確認",
-        "summary": "公式ライブスケジュールを確認。掲載されている2026年公演は終了しており、次回日程は確認できない。",
+        "summary": "公式ライブスケジュールの直近公演は11月14・15日の山梨公演。終了後の次回日程は確認できない。",
         "url": "https://www.circodesastre.com/live-schedule"
       }
     },
@@ -108,9 +108,9 @@
       "url": "https://www.furosya.com/",
       "matchCompanies": ["劇団不労社"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "予定あり",
-        "summary": "公式サイトで『暗黒の喜劇』の横浜公演が2027年2月と確認できた。詳細日程は未掲載。",
+        "summary": "公式サイトで『暗黒の喜劇』横浜公演が2027年2月と確認。詳細日程・会場は未掲載。",
         "url": "https://www.furosya.com/"
       }
     },
@@ -138,10 +138,10 @@
       "matchCompanies": ["のあんじー"],
       "matchTitles": ["のあんじー"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "要再確認",
-        "summary": "公式SNSの投稿本文を開けず、新しい公演の日程を確認できなかった。",
-        "url": "https://x.com/noangie_theater"
+        "summary": "公式Xの投稿本文を取得できず、新しい公演の日程を確認できなかった。",
+        "url": "https://x.com/noangie0804"
       }
     },
     {
@@ -153,9 +153,9 @@
       "matchCompanies": ["平原演劇祭"],
       "matchTitles": ["平原演劇祭"],
       "latest": {
-        "checkedAt": "2026-11-25",
-        "status": "次回未確認",
-        "summary": "公式アカウントの告知から11月13日の地質演劇は終了。次回日程は確認できない。",
+        "checkedAt": "2026-11-28",
+        "status": "要再確認",
+        "summary": "公式Xは本文を取得できず。前回確認した11月13日の公演は終了済みで、次回日程は確認できない。",
         "url": "https://x.com/heigenfes"
       }
     },
@@ -196,9 +196,9 @@
       "url": "https://niwagekidan.org/",
       "matchCompanies": ["庭劇団ペニノ"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "次回未確認",
-        "summary": "登録済み『埋火』は11月15日まで。公式サイトに次回公演の日程告知は見当たらない。",
+        "summary": "公式サイトに次回公演の日程告知は見当たらない。登録済み『埋火』は11月15日まで。",
         "url": "https://niwagekidan.org/"
       }
     },
@@ -211,9 +211,9 @@
       "matchCompanies": ["宇宙論☆講座"],
       "matchTitles": ["宇宙論☆講座"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "予定あり",
-        "summary": "公式サイトに2027年の照明部主催「光の演劇祭」の予定があるが、日程・会場は未掲載。",
+        "summary": "公式サイト・告知で2027年の照明部主催「光の演劇祭」の予定を確認。日程・会場は未掲載。",
         "url": "https://uchuuronkouza.wixsite.com/musical-top-of-japan"
       }
     },
@@ -225,7 +225,7 @@
       "url": "https://strangeseed.info/",
       "matchTitles": ["ストレンジシード"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "予定あり",
         "summary": "公式発表でストレンジシード静岡2027の開催（5月2〜4日、静岡市内）を確認。個別ラインアップは未発表。",
         "url": "https://project.strangeseed.info/news/post-2370/"
@@ -239,9 +239,9 @@
       "url": "https://gekidanampersand.wixsite.com/mysite",
       "matchCompanies": ["劇団アンパサンド"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "次回未確認",
-        "summary": "公式サイトで東京・三重・札幌公演が11月15日までに終了したことを確認。次回公演の告知は見当たらない。",
+        "summary": "公式サイトの最新情報は『立ち止まるには近すぎる』の三重公演追加販売。公演は11月15日までで、次回公演の告知はない。",
         "url": "https://gekidanampersand.wixsite.com/mysite"
       }
     },
@@ -254,9 +254,9 @@
       "matchCompanies": ["ナイロン100℃"],
       "matchTitles": ["ナイロン100℃", "NYLON100℃"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "次回未確認",
-        "summary": "公式スケジュールでは50th SESSION『管理人ご夫妻』は全公演終了。確認できた2027年の予定は団員個人の出演で、劇団本公演の告知はない。",
+        "summary": "公式スケジュールで50th SESSION『管理人ご夫妻』の公演情報を確認。確認できる次回の劇団本公演はない。",
         "url": "https://sillywalk.com/nylon/schedule.html"
       }
     },
@@ -268,9 +268,9 @@
       "url": "https://haikikou.stage.corich.jp/profile",
       "matchCompanies": ["排気口"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "予定あり",
-        "summary": "主宰の公式note（9月19日公開）で次の新作長編の準備が進行中と確認。日程は調整中。主宰が出演するpoco『隣家』は11月23日までで終了。",
+        "summary": "主宰の公式noteで、2027年以降に新作長編を予定と確認。日程は調整中。",
         "url": "https://note.com/haikikou/n/n7d664794a943"
       }
     },
@@ -282,10 +282,10 @@
       "url": "https://x.com/norimizua",
       "matchTitles": ["飴屋法水"],
       "latest": {
-        "checkedAt": "2026-11-25",
+        "checkedAt": "2026-11-28",
         "status": "要再確認",
-        "summary": "公式SNSの投稿本文を取得できず、新たな出演・参加公演を確認できなかった。",
-        "url": "https://x.com/housuiameya"
+        "summary": "公式Xの投稿本文を取得できず、新たな出演・参加公演を確認できなかった。",
+        "url": "https://x.com/norimizua"
       }
     },
     {
