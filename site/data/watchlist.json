@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-30",
   "items": [
     {
       "id": "ypam-2027-program",
@@ -300,6 +300,21 @@
         "status": "予定あり",
         "summary": "2027年1月22日『独特な演説会』、1月23〜24日 第九回公演『アレト』。いずれも大手町三井ホール。",
         "url": "https://eplus.jp/sf/detail/2833420001"
+      }
+    },
+    {
+      "id": "tokatsu-sports",
+      "type": "団体",
+      "name": "東葛スポーツ",
+      "reason": "金山寿甲が構成・演出を手がける演劇ユニット。新作と公演情報を追う。",
+      "url": "https://www.tokatsusports.com/",
+      "matchCompanies": ["東葛スポーツ"],
+      "matchTitles": ["東葛スポーツ"],
+      "latest": {
+        "checkedAt": "2026-11-30",
+        "status": "予定あり",
+        "summary": "『C-WALK』が12月2〜6日、シアター1010 稽古場1で上演。観劇カレンダーに登録済み。",
+        "url": "https://www.tokatsusports.com/"
       }
     }
   ]
