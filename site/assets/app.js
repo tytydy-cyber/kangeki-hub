@@ -26,17 +26,11 @@
       ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])
     );
 
-  function renderPulse(proposals, watchlist, digest) {
+  function renderPulse(proposals) {
     const proposalCount = proposals.items?.length ?? ((proposals.nextMonth?.length || 0) + (proposals.special?.length || 0));
-    const watchCount = watchlist.items?.length || 0;
-    const change = digest.comparison
-      ? digest.comparison.current - digest.comparison.previous
-      : null;
     pulse.innerHTML = `<div class="pulse-head"><span>今週の更新</span><span>最終更新 ${esc(proposals.generatedAt)}</span></div>
       <div class="pulse-grid">
         <a href="proposals.html"><strong>${proposalCount}</strong><span>検討中の提案</span><small>未登録公演を確認</small></a>
-        <a href="follows.html"><strong>${watchCount}</strong><span>フォロー対象</span><small>団体・イベント・情報源</small></a>
-        <a href="digest.html"><strong>${change === null ? "—" : `${change > 0 ? "+" : ""}${change}`}</strong><span>登録ペース</span><small>前の90日との差</small></a>
       </div>`;
   }
 
@@ -602,10 +596,6 @@
       app.innerHTML = `<p class="empty">データを読み込めませんでした（${esc(err.message)}）</p>`;
     });
 
-  Promise.all([
-    fetch("data/proposals.json?v=21").then((r) => r.json()),
-    fetch("data/watchlist.json?v=21").then((r) => r.json()),
-    fetch("data/digest.json?v=21").then((r) => r.json()),
-  ]).then(([proposals, watchlist, digest]) => renderPulse(proposals, watchlist, digest))
+  fetch("data/proposals.json?v=22").then((r) => r.json()).then(renderPulse)
     .catch(() => { pulse.hidden = true; });
 })();

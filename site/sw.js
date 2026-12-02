@@ -3,7 +3,7 @@
  * - データ（data/*.json）: network-first（オンライン時は最新、オフライン時はキャッシュ）
  * パスはすべて sw.js からの相対で解決するため、ルート配信でも /kangeki-hub/ 配信でも動く。
  */
-const VERSION = "v21";
+const VERSION = "v22";
 const SHELL_CACHE = `shell-${VERSION}`;
 const DATA_CACHE = `data-${VERSION}`;
 
