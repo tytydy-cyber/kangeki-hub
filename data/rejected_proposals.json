@@ -180,5 +180,23 @@
     "url": "https://setagaya-pt.jp/stage/36893/",
     "rejectedAt": "2026-11-13",
     "reason": "センスがない（本人評価）"
+  },
+  {
+    "title": "明治座『赤ひげ』",
+    "dates": "2026/12/6(日)〜12/22(火)",
+    "url": "https://www.meijiza.co.jp/info/2026/2026_12_01/",
+    "rejectedAt": "2026-12-02"
+  },
+  {
+    "title": "鈴木製作所『ガラスの動物園』",
+    "dates": "2026/12/9(水)〜12/20(日)",
+    "url": "https://suzukiworks.net/glassmenagerie/",
+    "rejectedAt": "2026-12-02"
+  },
+  {
+    "title": "ミュージカル『モンティ・パイソンのSPAMALOT』",
+    "dates": "2027/1/6(水)〜1/31(日)",
+    "url": "https://www.spamalot.jp/schedule.html",
+    "rejectedAt": "2026-12-02"
   }
 ]
