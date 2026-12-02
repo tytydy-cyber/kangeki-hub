@@ -16,6 +16,7 @@
   <a class="brand" href="./"><span>松田観劇カレンダー</span></a>
   <p class="lead">気になる公演を集め、次に見るものを探すための観劇手帖。<a href="https://t.co/EUlUPtGV4T">Googleカレンダー</a>から毎日更新。</p>
 </header>
+<div class="sticky-controls">
 <div class="navigation-row">
 <nav class="site-nav" aria-label="メインナビゲーション">
   <a href="./" aria-current="page">予定</a>
@@ -24,17 +25,20 @@
   <a class="insights-button" href="digest.html">傾向を見る</a>
 </div>
 
-<section id="pulse" class="pulse" aria-label="更新状況"><p class="loading">更新状況を読み込み中…</p></section>
+
 
 <div class="sticky-bar">
   <nav class="tabs" role="tablist">
-    <button class="tab active" data-view="now" role="tab" aria-selected="true">これから</button>
-    <button class="tab" data-view="archive" role="tab" aria-selected="false">過去</button>
-    <button class="tab" data-view="companies" role="tab" aria-selected="false">劇団別</button>
-    <button class="tab" data-view="venues" role="tab" aria-selected="false">会場別</button>
+    <button class="tab active" data-view="now" role="tab" aria-selected="true" tabindex="0">これから</button>
+    <button class="tab" data-view="archive" role="tab" aria-selected="false" tabindex="-1">過去</button>
+    <button class="tab" data-view="companies" role="tab" aria-selected="false" tabindex="-1">劇団別</button>
+    <button class="tab" data-view="venues" role="tab" aria-selected="false" tabindex="-1">会場別</button>
   </nav>
   <input id="search" type="search" placeholder="タイトル・劇団・会場で検索" autocomplete="off">
 </div>
+</div>
+
+<section id="pulse" class="pulse" aria-label="更新状況"><p class="loading">更新状況を読み込み中…</p></section>
 
 <details class="filter-disclosure" id="date-disclosure">
   <summary>日程で絞り込む</summary>
@@ -47,7 +51,7 @@
       <button id="date-clear" hidden>クリア</button>
     </div>
     <div class="months">
-      <span class="datelabel" id="months-year"></span>
+      <select class="datelabel" id="months-year" aria-label="絞り込みの年"></select>
       <div class="month-btns" id="month-btns"></div>
     </div>
   </div>

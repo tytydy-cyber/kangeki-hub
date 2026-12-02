@@ -891,3 +891,12 @@ footer {
   .navigation-row .site-nav a { flex: 1; }
   .insights-button { padding: 0.45rem 0.6rem; }
 }
+
+/* 全画面で主タブを固定。予定画面では表示切替と検索も一緒に追従する。 */
+.navigation-row { position: sticky; top: 0; z-index: 30; background: var(--bg); }
+.sticky-controls { position: sticky; top: 0; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--border); margin-bottom: 1rem; }
+.sticky-controls .navigation-row { position: static; margin-bottom: 0; }
+.sticky-controls .sticky-bar { position: static; margin: 0; padding: 0.55rem 0 0.5rem; background: var(--bg); backdrop-filter: none; -webkit-backdrop-filter: none; }
+.sticky-controls .sticky-bar.stuck { box-shadow: none; }
+#months-year { background: var(--bg); color: var(--fg); border: 1px solid var(--border); border-radius: 3px; padding: 0.45rem; }
+html { scroll-padding-top: 190px; }

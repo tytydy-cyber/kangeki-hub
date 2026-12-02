@@ -112,6 +112,7 @@
   }
 
   function ticketBlock(ev) {
+    if (ev.end < todayStr) return "";
     const ids = ev.eventIds || [ev.id];
     const entries = [...new Set(ids.map((id) => ticketing.get(id)).filter(Boolean))];
     const stages = entries.flatMap((entry) => entry.stages.map(ticketStage)).filter(Boolean);
@@ -386,24 +387,30 @@
 
   function render() {
     const range = dateRange();
-    if (range) {
-      // 日程逆引きモード: タブより優先して期間と重なる公演を表示
+    if (range && (view === "now" || view === "archive")) {
+      // 日程一覧は指定期間、団体・会場タブは同じ期間に該当する一覧を表示
       app.innerHTML = renderDateResults(events.filter(matches), range[0], range[1]);
       return;
     }
+    const datedEvents = range
+      ? events.filter((e) => e.start <= range[1] && range[0] <= e.end)
+      : events;
     if (view === "companies" && selectedCompany) {
       // 劇団詳細では検索ではなく劇団で絞る
-      app.innerHTML = renderCompanies(events);
+      app.innerHTML = renderCompanies(datedEvents);
       return;
     }
     if (view === "venues" && selectedVenue) {
-      app.innerHTML = renderVenues(events);
+      app.innerHTML = renderVenues(datedEvents);
       return;
     }
-    const list = events.filter(matches);
+    const list = datedEvents.filter(matches);
+    const visibleCount = view === "now"
+      ? list.filter((e) => e.end >= todayStr).length
+      : view === "archive" ? list.filter((e) => e.end < todayStr).length : list.length;
     const note =
       query && view !== "companies" && view !== "venues"
-        ? `<p class="result-note">「<b>${esc(query)}</b>」で絞り込み中 ・ ${list.length}件</p>`
+        ? `<p class="result-note">「<b>${esc(query)}</b>」で絞り込み中 ・ ${visibleCount}件</p>`
         : "";
     app.innerHTML =
       note +
@@ -422,6 +429,7 @@
       const selected = t.dataset.view === v;
       t.classList.toggle("active", selected);
       t.setAttribute("aria-selected", String(selected));
+      t.tabIndex = selected ? 0 : -1;
     });
     render();
   }
@@ -433,6 +441,18 @@
       setView(tab.dataset.view);
     })
   );
+
+  tabs.forEach((tab, index) => tab.addEventListener("keydown", (e) => {
+    let next;
+    if (e.key === "ArrowRight") next = (index + 1) % tabs.length;
+    else if (e.key === "ArrowLeft") next = (index + tabs.length - 1) % tabs.length;
+    else if (e.key === "Home") next = 0;
+    else if (e.key === "End") next = tabs.length - 1;
+    else return;
+    e.preventDefault();
+    tabs[next].click();
+    tabs[next].focus();
+  }));
 
   app.addEventListener("click", (e) => {
     const chip = e.target.closest("[data-company]");
@@ -480,10 +500,16 @@
     render();
   }
 
-  // 1〜12月のワンボタン。当年の該当月をまるごと日程検索する
+  // 年を選んで、その年の1〜12月を日程検索する。
   const monthBtnsEl = document.getElementById("month-btns");
-  const monthYear = Number(todayStr.slice(0, 4));
-  document.getElementById("months-year").textContent = `${monthYear}年`;
+  const yearSelect = document.getElementById("months-year");
+  let monthYear = todayYear;
+  yearSelect.innerHTML = Array.from({ length: 11 }, (_, i) => todayYear - 5 + i)
+    .map((year) => `<option value="${year}"${year === todayYear ? " selected" : ""}>${year}年</option>`).join("");
+  yearSelect.addEventListener("change", () => {
+    monthYear = Number(yearSelect.value);
+    syncMonthButtons();
+  });
 
   function monthRange(m) {
     const last = new Date(Date.UTC(monthYear, m, 0)).getUTCDate();
@@ -512,6 +538,7 @@
     for (const b of monthBtnsEl.children) {
       const [from, to] = quickRangeFor(b);
       b.classList.toggle("active", dateFrom === from && dateTo === to);
+      b.classList.toggle("current", !b.dataset.week && monthYear === todayYear && Number(b.dataset.month) === currentMonth);
     }
   }
 
@@ -521,7 +548,7 @@
     Array.from(
       { length: 12 },
       (_, i) =>
-        `<button class="month-btn${i + 1 === currentMonth ? " current" : ""}" data-month="${i + 1}">${i + 1}月</button>`
+        `<button class="month-btn${monthYear === todayYear && i + 1 === currentMonth ? " current" : ""}" data-month="${i + 1}">${i + 1}月</button>`
     ).join("");
 
   monthBtnsEl.addEventListener("click", (e) => {
