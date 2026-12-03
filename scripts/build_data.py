@@ -105,6 +105,8 @@ VENUE_ALIASES = {
     "Akasaka Sacas": "赤坂サカス",
     "Roppongi": "六本木",
     "Asagaya Art Space Plot": "阿佐ヶ谷アートスペース・プロット",
+    "space早稲田": "Space早稲田",
+    "高円寺K’sスタジオ": "高円寺K'sスタジオ",
 }
 
 

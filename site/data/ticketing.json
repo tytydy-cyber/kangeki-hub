@@ -1,30 +1,17 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-12-04",
   "items": [
-    {
-      "eventIds": [
-        "r1ppfv3b5ds8olat63ltf8uong@google.com"
-      ],
-      "title": "深海洋燈「KID〜キッド〜」",
-      "checkedAt": "2026-11-28",
-      "stages": [
-        {
-          "label": "一般",
-          "opensAt": "2026-09-26T12:00:00+09:00",
-          "url": "https://ameblo.jp/shinkailamp/entry-12978644247.html"
-        }
-      ]
-    },
     {
       "eventIds": [
         "cnunrk6vpdh84um6oc795uqtps@google.com"
       ],
       "title": "ももちの世界#12『小さい音/大きな光』",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-04",
       "stages": [
         {
           "label": "一般",
           "opensAt": "2026-09-01T10:00:00+09:00",
+          "closesAt": "2026-12-11T23:59:00+09:00",
           "url": "https://cloud-pass.jp/get/momochi"
         }
       ]
@@ -34,13 +21,12 @@
         "evn85s6dn0qes46ka0419v2hj0@google.com"
       ],
       "title": "優しい劇団「データラメッチを抱きしめる」名古屋公演",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-04",
       "stages": [
         {
           "label": "一般",
           "opensAt": "2026-08-08T18:00:00+09:00",
-          "url": "https://yasashiigekidan.wixsite.com/official/detarame",
-          "closesAt": "2026-12-09T23:59:00+09:00"
+          "url": "https://yasashiigekidan.wixsite.com/official/detarame"
         }
       ]
     },
@@ -49,12 +35,27 @@
         "f4ch1ledankuhpjcmc3vdolbig@google.com"
       ],
       "title": "ティーファクトリー『AOI』『六号室』",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-04",
       "stages": [
         {
           "label": "一般",
-          "opensAt": "2026-11-07T10:00:00+09:00",
-          "url": "https://www.musashino.or.jp/k_theatre/1002050/1003231/1010066.html"
+          "opensAt": "2026-11-22T10:00:00+09:00",
+          "closesAt": "2027-01-14T18:00:00+09:00",
+          "url": "https://eplus.jp/sf/detail/4630120001-P0030001"
+        }
+      ]
+    },
+    {
+      "eventIds": [
+        "fkfc0pmv7e8k8hve06jbd7oijc@google.com"
+      ],
+      "title": "吉本新喜劇「舞台吉本新喜劇東京特別公演」",
+      "checkedAt": "2026-12-04",
+      "stages": [
+        {
+          "label": "一般",
+          "opensAt": "2026-09-19T10:00:00+09:00",
+          "url": "https://imm.theater/schedule/shinkigeki2026.html"
         }
       ]
     }

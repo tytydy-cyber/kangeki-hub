@@ -1,43 +1,39 @@
 {
- "generatedAt": "2026-11-06",
+ "generatedAt": "2026-12-04",
  "cadence": "月次更新（毎月最初の金曜）",
  "window": {
   "days": 90,
-  "from": "2026-08-09",
-  "to": "2026-11-06"
+  "from": "2026-09-06",
+  "to": "2026-12-04"
  },
  "overview": {
   "stats": [
    {
     "label": "直近90日の新規登録",
-    "value": "55公演"
+    "value": "62公演"
    },
    {
     "label": "前の90日との差",
-    "value": "-4公演"
+    "value": "+10公演"
    },
    {
     "label": "初登場の団体",
-    "value": "26団体"
+    "value": "22団体"
    },
    {
     "label": "継続して追う団体",
-    "value": "19団体"
+    "value": "30団体"
    }
   ],
   "text": "鑑賞実績ではなく、カレンダーへ何を登録したかを分析。直近90日を前の90日と比べ、関心の広がりと継続を捉える。"
  },
  "comparison": {
-  "current": 55,
-  "previous": 59,
-  "currentLabel": "2026-08-09〜2026-11-06",
-  "previousLabel": "2026-05-11〜2026-08-08"
+  "current": 62,
+  "previous": 52,
+  "currentLabel": "2026-09-06〜2026-12-04",
+  "previousLabel": "2026-06-08〜2026-09-05"
  },
  "registrationPace": [
-  {
-   "month": "2025-11",
-   "count": 16
-  },
   {
    "month": "2025-12",
    "count": 14
@@ -56,7 +52,7 @@
   },
   {
    "month": "2026-04",
-   "count": 19
+   "count": 18
   },
   {
    "month": "2026-05",
@@ -81,6 +77,14 @@
   {
    "month": "2026-10",
    "count": 20
+  },
+  {
+   "month": "2026-11",
+   "count": 15
+  },
+  {
+   "month": "2026-12",
+   "count": 5
   }
  ],
  "momentum": [
@@ -97,25 +101,37 @@
    "delta": 2
   },
   {
+   "name": "川谷絵音 presents 独特な人",
+   "current": 2,
+   "previous": 0,
+   "delta": 2
+  },
+  {
+   "name": "平原演劇祭",
+   "current": 2,
+   "previous": 0,
+   "delta": 2
+  },
+  {
+   "name": "東京にこにこちゃん",
+   "current": 2,
+   "previous": 0,
+   "delta": 2
+  },
+  {
+   "name": "1ZA",
+   "current": 1,
+   "previous": 0,
+   "delta": 1
+  },
+  {
+   "name": "7度",
+   "current": 1,
+   "previous": 0,
+   "delta": 1
+  },
+  {
    "name": "9PROJECT",
-   "current": 1,
-   "previous": 0,
-   "delta": 1
-  },
-  {
-   "name": "B子",
-   "current": 1,
-   "previous": 0,
-   "delta": 1
-  },
-  {
-   "name": "PSYCHOSIS × SHINKAI LAMP",
-   "current": 1,
-   "previous": 0,
-   "delta": 1
-  },
-  {
-   "name": "poco",
    "current": 1,
    "previous": 0,
    "delta": 1
@@ -131,43 +147,19 @@
    "current": 1,
    "previous": 0,
    "delta": 1
-  },
-  {
-   "name": "ぺぺぺの会",
-   "current": 1,
-   "previous": 0,
-   "delta": 1
-  },
-  {
-   "name": "ももちの世界",
-   "current": 1,
-   "previous": 0,
-   "delta": 1
   }
  ],
  "discoveries": [
   {
-   "name": "シンビーボックス",
-   "count": 1
+   "name": "川谷絵音 presents 独特な人",
+   "count": 2
   },
   {
    "name": "野戦之月",
    "count": 1
   },
   {
-   "name": "維新派",
-   "count": 1
-  },
-  {
-   "name": "モメラス",
-   "count": 1
-  },
-  {
    "name": "謎音研究所",
-   "count": 1
-  },
-  {
-   "name": "ウンゲツィーファ×玉田企画",
    "count": 1
   },
   {
@@ -191,7 +183,19 @@
    "count": 1
   },
   {
-   "name": "テアトル・オン・デマンド",
+   "name": "ぺぺぺの会",
+   "count": 1
+  },
+  {
+   "name": "フライングシアター自由劇場",
+   "count": 1
+  },
+  {
+   "name": "いげた屋",
+   "count": 1
+  },
+  {
+   "name": "山本卓卓×北尾亘",
    "count": 1
   }
  ],
@@ -201,16 +205,16 @@
    "count": 6
   },
   {
+   "name": "深海洋燈",
+   "count": 4
+  },
+  {
    "name": "優しい劇団",
    "count": 4
   },
   {
-   "name": "深海洋燈",
-   "count": 3
-  },
-  {
-   "name": "劇団不労社",
-   "count": 3
+   "name": "平原演劇祭",
+   "count": 4
   },
   {
    "name": "大駱駝艦",
@@ -225,26 +229,26 @@
    "count": 3
   },
   {
+   "name": "劇団不労社",
+   "count": 3
+  },
+  {
+   "name": "東京にこにこちゃん",
+   "count": 3
+  },
+  {
    "name": "立川がじら",
+   "count": 2
+  },
+  {
+   "name": "中野坂上デーモンズ",
    "count": 2
   },
   {
    "name": "新宿梁山泊",
    "count": 2
-  },
-  {
-   "name": "唐組",
-   "count": 2
-  },
-  {
-   "name": "ロロ",
-   "count": 2
-  },
-  {
-   "name": "ダダルズ",
-   "count": 2
   }
  ],
- "upcomingCount": 60,
+ "upcomingCount": 55,
  "notes": "Googleカレンダーへの登録日を基準に公演単位で集計。登録は興味・把握を示すもので、実際の鑑賞数や評価ではない。"
 }
