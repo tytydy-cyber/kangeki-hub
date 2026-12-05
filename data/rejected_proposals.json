@@ -204,5 +204,40 @@
     "dates": "2026/12/23(水)〜12/28(月)",
     "url": "https://theatertainment.jp/translated-drama/157469/",
     "rejectedAt": "2026-12-02"
+  },
+  {
+    "title": "NODA・MAP番外公演『THE BEE』",
+    "dates": "2026/11/2(月)〜12/6(日)",
+    "url": "https://www.nodamap.com/thebee2026/",
+    "rejectedAt": "2026-12-05",
+    "reason": "チケットが取れなかった"
+  },
+  {
+    "title": "劇団カクシンハン『シン・タイタス REBORN』",
+    "dates": "2027/1/22(金)〜1/24(日)",
+    "url": "https://kakushinhan.org/shintitus2027/",
+    "rejectedAt": "2026-12-05",
+    "reason": "王道のものはたまーにでいい"
+  },
+  {
+    "title": "高千穂の夜神楽",
+    "dates": "2027/1/30(土)〜1/31(日)",
+    "url": "https://www.ntj.jac.go.jp/schedule/kokuritsu_s/2026/0901/",
+    "rejectedAt": "2026-12-05",
+    "reason": "神楽はみたいが屋内で見ても仕方がない"
+  },
+  {
+    "title": "記憶の双六 ― フジサワ名店ビル：391THEATREプロジェクト in YPAM Fringe 2027",
+    "dates": "2027/2/5(金)〜2/14(日)",
+    "url": "https://ypam.jp/2027/program/index.html",
+    "rejectedAt": "2026-12-05",
+    "reason": "モチーフは面白いがすごろく形式に興味を引かない"
+  },
+  {
+    "title": "モメラス『28時01分、蜜柑』",
+    "dates": "2027/2/5(金)〜2/7(日)",
+    "url": "https://ypam.jp/2027/program/fr05/index.html",
+    "rejectedAt": "2026-12-05",
+    "reason": "ピックされた理由が不明"
   }
 ]
