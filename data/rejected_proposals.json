@@ -239,5 +239,32 @@
     "url": "https://ypam.jp/2027/program/fr05/index.html",
     "rejectedAt": "2026-12-05",
     "reason": "ピックされた理由が不明"
+  },
+  {
+    "title": "新国立劇場『ミノタウロスの皿』",
+    "dates": "2026/12/10(木)〜12/28(月)",
+    "url": "https://www.nntt.jac.go.jp/play/the-minotaurs-plate/",
+    "rejectedAt": "2026-12-08",
+    "reason": "委任された嗜好照合により除外（Codex判断）。原作の面白さと学び枠が中心で、今回の上演に固有の体験を勧める具体的根拠が不足。本人の作品評ではない。",
+    "decidedBy": "codex",
+    "decisionBasis": "user-delegated-preference-review"
+  },
+  {
+    "title": "エゴ・トンネル",
+    "dates": "2027/2/11(木祝)〜2/13(土) 11:00〜21:30・30分ごと入場",
+    "url": "https://ypam.jp/2027/program/fr14/index.html",
+    "rejectedAt": "2026-12-08",
+    "reason": "委任された嗜好照合により除外（Codex判断）。身体所有感という概念と一人称型という形式が推薦根拠の中心で、実際に何を体験・目撃できるかの確認が不足。本人の作品評ではない。",
+    "decidedBy": "codex",
+    "decisionBasis": "user-delegated-preference-review"
+  },
+  {
+    "title": "オル太『Eternal Labor（エターナル・レイバー）』",
+    "dates": "2027/2/11(木祝)〜2/14(日)",
+    "url": "https://ypam.jp/2027/program/fr38/index.html",
+    "rejectedAt": "2026-12-08",
+    "reason": "委任された嗜好照合により除外（Codex判断）。虫になる設定と複数メディア・連動ゲームを根拠にしたが、具体的な上演体験の魅力を十分に確認できていない。本人の作品評ではない。",
+    "decidedBy": "codex",
+    "decisionBasis": "user-delegated-preference-review"
   }
 ]
