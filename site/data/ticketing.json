@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-11",
   "items": [
     {
       "eventIds": [
         "cnunrk6vpdh84um6oc795uqtps@google.com"
       ],
       "title": "ももちの世界#12『小さい音/大きな光』",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-11",
       "stages": [
         {
           "label": "一般",
@@ -21,7 +21,7 @@
         "evn85s6dn0qes46ka0419v2hj0@google.com"
       ],
       "title": "優しい劇団「データラメッチを抱きしめる」名古屋公演",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-11",
       "stages": [
         {
           "label": "一般",
@@ -35,7 +35,7 @@
         "f4ch1ledankuhpjcmc3vdolbig@google.com"
       ],
       "title": "ティーファクトリー『AOI』『六号室』",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-11",
       "stages": [
         {
           "label": "一般",
@@ -50,12 +50,40 @@
         "fkfc0pmv7e8k8hve06jbd7oijc@google.com"
       ],
       "title": "吉本新喜劇「舞台吉本新喜劇東京特別公演」",
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-11",
       "stages": [
         {
           "label": "一般",
           "opensAt": "2026-09-19T10:00:00+09:00",
           "url": "https://imm.theater/schedule/shinkigeki2026.html"
+        }
+      ]
+    },
+    {
+      "eventIds": [
+        "fdl8hrtg1u31lmmj8v9hg2qqqg@google.com",
+        "ass2bk329eub7ueu2j4hs0317s@google.com"
+      ],
+      "title": "川谷絵音 presents 独特な人「独特な演説会」「アレト」",
+      "checkedAt": "2026-12-11",
+      "stages": [
+        {
+          "label": "一般（独特な演説会）",
+          "opensAt": "2026-12-12T10:00:00+09:00",
+          "closesAt": "2027-01-18T18:00:00+09:00",
+          "url": "https://eplus.jp/sf/detail/2833420001"
+        },
+        {
+          "label": "一般（アレト 1/23）",
+          "opensAt": "2026-12-12T10:00:00+09:00",
+          "closesAt": "2027-01-19T18:00:00+09:00",
+          "url": "https://eplus.jp/sf/detail/2833420001"
+        },
+        {
+          "label": "一般（アレト 1/24）",
+          "opensAt": "2026-12-12T10:00:00+09:00",
+          "closesAt": "2027-01-20T18:00:00+09:00",
+          "url": "https://eplus.jp/sf/detail/2833420001"
         }
       ]
     }
