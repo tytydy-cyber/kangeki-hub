@@ -266,5 +266,29 @@
     "reason": "委任された嗜好照合により除外（Codex判断）。虫になる設定と複数メディア・連動ゲームを根拠にしたが、具体的な上演体験の魅力を十分に確認できていない。本人の作品評ではない。",
     "decidedBy": "codex",
     "decisionBasis": "user-delegated-preference-review"
+  },
+  {
+    "title": "青年劇場「あの夏の絵」",
+    "dates": "2027/1/20(水)〜1/27(水)",
+    "url": "https://www.seinengekijo.co.jp/s/anonatu/index.html",
+    "rejectedAt": "2026-12-11",
+    "reason": "全くちがう（本人評価）",
+    "decidedBy": "user"
+  },
+  {
+    "title": "新国立劇場 演劇研修所「ブルーストッキングの女たち」",
+    "dates": "2027/2/9(火)〜2/14(日)",
+    "url": "https://www.nntt.jac.go.jp/play/women-in-blue-stockings2027/",
+    "rejectedAt": "2026-12-11",
+    "reason": "全くちがう（本人評価）",
+    "decidedBy": "user"
+  },
+  {
+    "title": "ホリプロステージ「ヘッダ・ガブラー」",
+    "dates": "2027/2/19(金)〜2/28(日)",
+    "url": "https://horipro-stage.jp/stage/heddagabler2027/",
+    "rejectedAt": "2026-12-11",
+    "reason": "全くちがう（本人評価）",
+    "decidedBy": "user"
   }
 ]
