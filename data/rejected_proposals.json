@@ -290,5 +290,29 @@
     "rejectedAt": "2026-12-11",
     "reason": "全くちがう（本人評価）",
     "decidedBy": "user"
+  },
+  {
+    "title": "ガスパル・リサノ『金と血』",
+    "dates": "2027/2/11(木祝)〜2/14(日)",
+    "url": "https://ypam.jp/2027/program/fr63/index.html",
+    "rejectedAt": "2026-12-11",
+    "reason": "YPAMをイベント単位にまとめるため個別提案は却下（本人指示）。作品の内容自体への否定評価とは区別。",
+    "decidedBy": "user"
+  },
+  {
+    "title": "HER KITCHEN",
+    "dates": "2027/2/8(月)〜2/10(水) 各19:00",
+    "url": "https://ypam.jp/2027/program/fr28/index.html",
+    "rejectedAt": "2026-12-11",
+    "reason": "YPAMをイベント単位にまとめるため個別提案は却下（本人指示）。作品の内容自体への否定評価とは区別。",
+    "decidedBy": "user"
+  },
+  {
+    "title": "ナンセンス劇団『横浜のメリー皇后を巡る』",
+    "dates": "2027/2/5(金)〜2/14(日) 10:00〜16:00に開始",
+    "url": "https://ypam.jp/2027/program/fr65/index.html",
+    "rejectedAt": "2026-12-11",
+    "reason": "YPAMをイベント単位にまとめるため個別提案は却下（本人指示）。作品の内容自体への否定評価とは区別。",
+    "decidedBy": "user"
   }
 ]
