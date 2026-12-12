@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-13",
   "items": [
     {
       "id": "ypam-2027-program",
@@ -379,6 +379,27 @@
         "status": "次回未確認",
         "summary": "公式サイトで確認できる「C-WALK」は12/2〜6の公演で終了。次回公演の告知は見当たらず。",
         "url": "https://www.tokatsusports.com/"
+      }
+    },
+    {
+      "id": "jizo-chudoku",
+      "type": "団体",
+      "name": "劇団「地蔵中毒」",
+      "reason": "言葉遣いやチラシの独特なセンスを含め、作品の方向性を追う。",
+      "url": "https://g-chudoku.jimdofree.com/",
+      "matchCompanies": [
+        "地蔵中毒",
+        "劇団「地蔵中毒」",
+        "劇団地蔵中毒"
+      ],
+      "matchTitles": [
+        "地蔵中毒"
+      ],
+      "latest": {
+        "checkedAt": "2026-12-13",
+        "status": "次回未確認",
+        "summary": "公式ホームの本公演情報は「情報公開まで、今しばらくお待ちください！」。次回の作品名・日程・会場は未確認。",
+        "url": "https://g-chudoku.jimdofree.com/"
       }
     }
   ]
