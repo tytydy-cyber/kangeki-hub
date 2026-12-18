@@ -1,41 +1,12 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-18",
   "items": [
-    {
-      "eventIds": [
-        "cnunrk6vpdh84um6oc795uqtps@google.com"
-      ],
-      "title": "ももちの世界#12『小さい音/大きな光』",
-      "checkedAt": "2026-12-11",
-      "stages": [
-        {
-          "label": "一般",
-          "opensAt": "2026-09-01T10:00:00+09:00",
-          "closesAt": "2026-12-11T23:59:00+09:00",
-          "url": "https://cloud-pass.jp/get/momochi"
-        }
-      ]
-    },
-    {
-      "eventIds": [
-        "evn85s6dn0qes46ka0419v2hj0@google.com"
-      ],
-      "title": "優しい劇団「データラメッチを抱きしめる」名古屋公演",
-      "checkedAt": "2026-12-11",
-      "stages": [
-        {
-          "label": "一般",
-          "opensAt": "2026-08-08T18:00:00+09:00",
-          "url": "https://yasashiigekidan.wixsite.com/official/detarame"
-        }
-      ]
-    },
     {
       "eventIds": [
         "f4ch1ledankuhpjcmc3vdolbig@google.com"
       ],
       "title": "ティーファクトリー『AOI』『六号室』",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-18",
       "stages": [
         {
           "label": "一般",
@@ -50,7 +21,7 @@
         "fkfc0pmv7e8k8hve06jbd7oijc@google.com"
       ],
       "title": "吉本新喜劇「舞台吉本新喜劇東京特別公演」",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-18",
       "stages": [
         {
           "label": "一般",
@@ -65,10 +36,10 @@
         "ass2bk329eub7ueu2j4hs0317s@google.com"
       ],
       "title": "川谷絵音 presents 独特な人「独特な演説会」「アレト」",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-18",
       "stages": [
         {
-          "label": "一般（独特な演説会）",
+          "label": "一般（独特な演説会 1/22）",
           "opensAt": "2026-12-12T10:00:00+09:00",
           "closesAt": "2027-01-18T18:00:00+09:00",
           "url": "https://eplus.jp/sf/detail/2833420001"
@@ -84,6 +55,20 @@
           "opensAt": "2026-12-12T10:00:00+09:00",
           "closesAt": "2027-01-20T18:00:00+09:00",
           "url": "https://eplus.jp/sf/detail/2833420001"
+        }
+      ]
+    },
+    {
+      "eventIds": [
+        "0a49f2301e704aba9b84d2b732f8309e@google.com"
+      ],
+      "title": "劇団☆新感線「髑髏城の七人 LAST STAND」東京公演",
+      "checkedAt": "2026-12-18",
+      "stages": [
+        {
+          "label": "一般（東京12月公演）",
+          "opensAt": "2026-10-25T10:00:00+09:00",
+          "url": "https://www.vi-shinkansen.co.jp/dokuro2026/"
         }
       ]
     }

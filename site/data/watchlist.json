@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-18",
   "items": [
     {
       "id": "ypam-2027-program",
@@ -26,10 +26,10 @@
       "url": "https://note.com/kryuutai/m/mf908c9be37ce",
       "matchCompanies": [],
       "latest": {
-        "checkedAt": "2026-12-11",
-        "status": "要再確認",
-        "summary": "公式マガジンと11月号を再確認。2026年11月号（10/18公開）が確認できる最新記事で、12月号は見つからず。新しい候補情報は未確認。",
-        "url": "https://note.com/kryuutai/n/nfeb7b3021b3d"
+        "checkedAt": "2026-12-18",
+        "status": "確認済み",
+        "summary": "12月号が最新。1月号はまだ確認できない。12月号掲載作は公演日・既登録イベントと照合する。",
+        "url": "https://note.com/kryuutai/n/na817f3fec9f3"
       }
     },
     {
@@ -42,9 +42,9 @@
         "唐組"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "公式サイトでは第78回「虹屋敷」（10/3〜11/2）の公演情報が最新。終演後の次回公演は未発表。",
+        "summary": "公式公演記録の最新は第78回「虹屋敷」（2026年秋）。終演後の次回公演告知は未掲載。",
         "url": "https://karagumi.or.jp/"
       }
     },
@@ -58,10 +58,10 @@
         "秋の隕石"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "公式の2026年ページは今回本文を取得できず、2027年の開催・ラインアップは確認できない。前回確認済み情報から更新なし。",
-        "url": "https://autumnmeteorite.jp/ja/2026/"
+        "summary": "公式サイトで2026年公演の閉幕を確認。2027年の開催告知はまだ掲載されていない。",
+        "url": "https://autumnmeteorite.jp/ja"
       }
     },
     {
@@ -74,9 +74,9 @@
         "歌舞伎超祭"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "歌舞伎町タウン・マネージメントの最新お知らせ（12/2付まで）に歌舞伎超祭の次回告知は見当たらず。",
+        "summary": "歌舞伎町タウン・マネージメントのお知らせ一覧は10月29日付まで確認。歌舞伎超祭の次回告知は見当たらない。",
         "url": "https://www.d-kabukicho.com/news/"
       }
     },
@@ -91,9 +91,9 @@
         "歌舞伎町アートナイト"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "公式サイトで確認できるのはBENTEN2（2025/11/1〜3）の情報。次回開催の告知は見つからず。",
+        "summary": "公式サイトで確認できる最新はBENTEN2（2025年）。次回開催の告知は見当たらない。",
         "url": "https://www.benten-kabukicho.com/"
       }
     },
@@ -110,10 +110,10 @@
         "仕立て屋のサーカス"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
-        "status": "次回未確認",
-        "summary": "公式スケジュールの最新公演は山梨の森での公演（11/14〜15）。その後の公演情報は掲載されていない。",
-        "url": "https://www.circodesastre.com/live-schedule"
+        "checkedAt": "2026-12-18",
+        "status": "予定あり",
+        "summary": "公式販売ページで仙台公演を2027年1月30・31日に確認。東京公演の新情報は未確認。",
+        "url": "https://livepocket.jp/p/circodesastre"
       }
     },
     {
@@ -165,9 +165,9 @@
         "のあんじー"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "要再確認",
-        "summary": "公式Xの投稿本文を取得できず、新作・公演情報は確認できない。",
+        "summary": "公式X投稿本文を取得できず、新作・公演の更新有無を確認できない。",
         "url": "https://x.com/noangie0804"
       }
     },
@@ -235,9 +235,9 @@
         "庭劇団ペニノ"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "公式トップに掲載された次回情報はなく、スタッフ募集のみ。既掲載の横浜公演は11/15に終了。",
+        "summary": "公式サイトの掲載内容は次回公演のスタッフ募集のみ。公演名・日程の告知は未掲載。",
         "url": "https://niwagekidan.org/"
       }
     },
@@ -254,9 +254,9 @@
         "宇宙論☆講座"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
-        "status": "要再確認",
-        "summary": "公式トップで2027年「光の演劇祭」の日程・会場・詳細を再確認できず。既報の開催予定が継続しているか未確認。",
+        "checkedAt": "2026-12-18",
+        "status": "予定あり",
+        "summary": "公式サイトに2027年「光の演劇祭」の記載があるが、開催時期・会場・演目は未掲載。",
         "url": "https://uchuuronkouza.wixsite.com/musical-top-of-japan"
       }
     },
@@ -270,10 +270,10 @@
         "ストレンジシード"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "予定あり",
-        "summary": "公式サイトで2027年5/2〜4、駿府城公園・青葉シンボルロードなど静岡市内での開催決定を再確認。観覧無料、一部予約・有料の場合あり。ラインアップ未発表。",
-        "url": "https://strangeseed.info/"
+        "summary": "公式に2027年5月2〜4日、静岡市内での開催が決定。個別作品の発表は2月中旬以降の予定。",
+        "url": "https://strangeseed.info/about/"
       }
     },
     {
@@ -286,9 +286,9 @@
         "劇団アンパサンド"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "公式サイトの最新公演情報は「立ち止まるには近すぎる」東京・三重公演（11/15まで）。次回公演は未発表。",
+        "summary": "公式サイトに確認できる最新は「立ち止まるには近すぎる」三都市ツアー（2026年10〜11月）。次回告知は未掲載。",
         "url": "https://gekidanampersand.wixsite.com/mysite"
       }
     },
@@ -306,10 +306,10 @@
         "NYLON100℃"
       ],
       "latest": {
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "公式スケジュールでは50th SESSION「管理人ご夫妻」は2026年9月に終了。劇団の次回公演告知は確認できない。",
-        "url": "https://www.sillywalk.com/nylon/schedule.html"
+        "summary": "公式サイトに劇団本公演の次回情報はない。団員の外部出演情報は掲載されている。",
+        "url": "https://www.sillywalk.com/nylon/"
       }
     },
     {
@@ -322,10 +322,10 @@
         "排気口"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
-        "status": "開催中",
-        "summary": "排気口主宰・菊地穂波個人の「怖い演劇を作ってみよう」ワークショップを公式noteで確認。12/12・19・20・26・27に開催予定。劇団公演ではない。",
-        "url": "https://note.com/haikikou/n/n2f42b7ca713f"
+        "checkedAt": "2026-12-18",
+        "status": "予定あり",
+        "summary": "主宰の12月5日記事で、2027年夏のホラー長編（仮題「邪神伝説」）と、別枠のロマンチックな新作構想を告知。日程・会場は未定。",
+        "url": "https://note.com/haikikou/n/n838f7e102bb6"
       }
     },
     {
@@ -338,10 +338,10 @@
         "飴屋法水"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
-        "status": "要再確認",
-        "summary": "公式Xの投稿本文を取得できず、出演・新作情報は確認できない。",
-        "url": "https://x.com/norimizua"
+        "checkedAt": "2026-12-18",
+        "status": "予定あり",
+        "summary": "11月11日付の本人アカウント投稿として、2027年中・時期未定、SCOOL予定の自作自演作と出演者募集を確認。具体日程は未定。",
+        "url": "https://teapaw.org/norimizua"
       }
     },
     {
@@ -375,9 +375,9 @@
         "東葛スポーツ"
       ],
       "latest": {
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "公式サイトで確認できる「C-WALK」は12/2〜6の公演で終了。次回公演の告知は見当たらず。",
+        "summary": "公式サイトで確認できる最新は『C-WALK』（2026年12月2〜6日）。次回公演告知は未掲載。",
         "url": "https://www.tokatsusports.com/"
       }
     },
@@ -396,9 +396,9 @@
         "地蔵中毒"
       ],
       "latest": {
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-18",
         "status": "次回未確認",
-        "summary": "公式ホームの本公演情報は「情報公開まで、今しばらくお待ちください！」。次回の作品名・日程・会場は未確認。",
+        "summary": "公式サイトの本公演欄は「情報公開まで、今しばらくお待ちください」。次回の詳細は未発表。",
         "url": "https://g-chudoku.jimdofree.com/"
       }
     }
