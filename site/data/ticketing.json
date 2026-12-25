@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-25",
   "items": [
     {
       "eventIds": [
         "f4ch1ledankuhpjcmc3vdolbig@google.com"
       ],
       "title": "ティーファクトリー『AOI』『六号室』",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "stages": [
         {
           "label": "一般",
@@ -18,31 +18,16 @@
     },
     {
       "eventIds": [
-        "fkfc0pmv7e8k8hve06jbd7oijc@google.com"
-      ],
-      "title": "吉本新喜劇「舞台吉本新喜劇東京特別公演」",
-      "checkedAt": "2026-12-18",
-      "stages": [
-        {
-          "label": "一般",
-          "opensAt": "2026-09-19T10:00:00+09:00",
-          "url": "https://imm.theater/schedule/shinkigeki2026.html"
-        }
-      ]
-    },
-    {
-      "eventIds": [
         "fdl8hrtg1u31lmmj8v9hg2qqqg@google.com",
         "ass2bk329eub7ueu2j4hs0317s@google.com"
       ],
       "title": "川谷絵音 presents 独特な人「独特な演説会」「アレト」",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-25",
       "stages": [
         {
           "label": "一般（独特な演説会 1/22）",
-          "opensAt": "2026-12-12T10:00:00+09:00",
-          "closesAt": "2027-01-18T18:00:00+09:00",
-          "url": "https://eplus.jp/sf/detail/2833420001"
+          "url": "https://eplus.jp/sf/detail/2833420001",
+          "status": "sold-out"
         },
         {
           "label": "一般（アレト 1/23）",
@@ -55,20 +40,6 @@
           "opensAt": "2026-12-12T10:00:00+09:00",
           "closesAt": "2027-01-20T18:00:00+09:00",
           "url": "https://eplus.jp/sf/detail/2833420001"
-        }
-      ]
-    },
-    {
-      "eventIds": [
-        "0a49f2301e704aba9b84d2b732f8309e@google.com"
-      ],
-      "title": "劇団☆新感線「髑髏城の七人 LAST STAND」東京公演",
-      "checkedAt": "2026-12-18",
-      "stages": [
-        {
-          "label": "一般（東京12月公演）",
-          "opensAt": "2026-10-25T10:00:00+09:00",
-          "url": "https://www.vi-shinkansen.co.jp/dokuro2026/"
         }
       ]
     }
