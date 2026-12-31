@@ -1,43 +1,39 @@
 {
- "generatedAt": "2026-12-04",
+ "generatedAt": "2027-01-01",
  "cadence": "月次更新（毎月最初の金曜）",
  "window": {
   "days": 90,
-  "from": "2026-09-06",
-  "to": "2026-12-04"
+  "from": "2026-10-04",
+  "to": "2027-01-01"
  },
  "overview": {
   "stats": [
    {
     "label": "直近90日の新規登録",
-    "value": "62公演"
+    "value": "57公演"
    },
    {
     "label": "前の90日との差",
-    "value": "+10公演"
+    "value": "+2公演"
    },
    {
     "label": "初登場の団体",
-    "value": "22団体"
+    "value": "24団体"
    },
    {
     "label": "継続して追う団体",
-    "value": "30団体"
+    "value": "22団体"
    }
   ],
   "text": "鑑賞実績ではなく、カレンダーへ何を登録したかを分析。直近90日を前の90日と比べ、関心の広がりと継続を捉える。"
  },
  "comparison": {
-  "current": 62,
-  "previous": 52,
-  "currentLabel": "2026-09-06〜2026-12-04",
-  "previousLabel": "2026-06-08〜2026-09-05"
+  "current": 57,
+  "previous": 55,
+  "currentLabel": "2026-10-04〜2027-01-01",
+  "previousLabel": "2026-07-06〜2026-10-03"
  },
  "registrationPace": [
-  {
-   "month": "2025-12",
-   "count": 14
-  },
   {
    "month": "2026-01",
    "count": 10
@@ -64,7 +60,7 @@
   },
   {
    "month": "2026-07",
-   "count": 23
+   "count": 22
   },
   {
    "month": "2026-08",
@@ -84,18 +80,18 @@
   },
   {
    "month": "2026-12",
-   "count": 5
+   "count": 22
   }
  ],
  "momentum": [
   {
-   "name": "ヌトミック",
+   "name": "アメツチ",
    "current": 2,
    "previous": 0,
    "delta": 2
   },
   {
-   "name": "南京豆NAMENAME",
+   "name": "中野坂上デーモンズ",
    "current": 2,
    "previous": 0,
    "delta": 2
@@ -131,19 +127,19 @@
    "delta": 1
   },
   {
-   "name": "9PROJECT",
+   "name": "M&M produce",
    "current": 1,
    "previous": 0,
    "delta": 1
   },
   {
-   "name": "いげた屋",
+   "name": "おらんだ vs ダーク横浜",
    "current": 1,
    "previous": 0,
    "delta": 1
   },
   {
-   "name": "くによし組",
+   "name": "まさゆきズと遊星D",
    "current": 1,
    "previous": 0,
    "delta": 1
@@ -155,11 +151,11 @@
    "count": 2
   },
   {
-   "name": "野戦之月",
-   "count": 1
+   "name": "アメツチ",
+   "count": 2
   },
   {
-   "name": "謎音研究所",
+   "name": "野戦之月",
    "count": 1
   },
   {
@@ -179,35 +175,27 @@
    "count": 1
   },
   {
-   "name": "集金娘",
-   "count": 1
-  },
-  {
-   "name": "ぺぺぺの会",
-   "count": 1
-  },
-  {
    "name": "フライングシアター自由劇場",
    "count": 1
   },
   {
-   "name": "いげた屋",
+   "name": "瀬戸内サーカスファクトリー",
    "count": 1
   },
   {
-   "name": "山本卓卓×北尾亘",
+   "name": "1ZA",
+   "count": 1
+  },
+  {
+   "name": "劇団壱劇屋東京支部",
+   "count": 1
+  },
+  {
+   "name": "吉本新喜劇",
    "count": 1
   }
  ],
  "recentTop": [
-  {
-   "name": "コンプソンズ",
-   "count": 6
-  },
-  {
-   "name": "深海洋燈",
-   "count": 4
-  },
   {
    "name": "優しい劇団",
    "count": 4
@@ -221,7 +209,7 @@
    "count": 3
   },
   {
-   "name": "流山児★事務所",
+   "name": "中野坂上デーモンズ",
    "count": 3
   },
   {
@@ -233,7 +221,15 @@
    "count": 3
   },
   {
+   "name": "コンプソンズ",
+   "count": 3
+  },
+  {
    "name": "東京にこにこちゃん",
+   "count": 3
+  },
+  {
+   "name": "集金娘",
    "count": 3
   },
   {
@@ -241,14 +237,14 @@
    "count": 2
   },
   {
-   "name": "中野坂上デーモンズ",
+   "name": "新宿梁山泊",
    "count": 2
   },
   {
-   "name": "新宿梁山泊",
+   "name": "深海洋燈",
    "count": 2
   }
  ],
- "upcomingCount": 55,
+ "upcomingCount": 46,
  "notes": "Googleカレンダーへの登録日を基準に公演単位で集計。登録は興味・把握を示すもので、実際の鑑賞数や評価ではない。"
 }

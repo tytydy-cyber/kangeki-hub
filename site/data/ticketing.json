@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2027-01-01",
   "items": [
     {
       "eventIds": [
         "f4ch1ledankuhpjcmc3vdolbig@google.com"
       ],
       "title": "ティーファクトリー『AOI』『六号室』",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2027-01-01",
       "stages": [
         {
           "label": "一般",
@@ -22,24 +22,24 @@
         "ass2bk329eub7ueu2j4hs0317s@google.com"
       ],
       "title": "川谷絵音 presents 独特な人「独特な演説会」「アレト」",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2027-01-01",
       "stages": [
         {
           "label": "一般（独特な演説会 1/22）",
-          "url": "https://eplus.jp/sf/detail/2833420001",
+          "url": "https://eplus.jp/sf/detail/2833420001-P0030013P021001?P1=0175",
           "status": "sold-out"
         },
         {
           "label": "一般（アレト 1/23）",
           "opensAt": "2026-12-12T10:00:00+09:00",
           "closesAt": "2027-01-19T18:00:00+09:00",
-          "url": "https://eplus.jp/sf/detail/2833420001"
+          "url": "https://diskgarage.com/ticket/detail/102929"
         },
         {
           "label": "一般（アレト 1/24）",
           "opensAt": "2026-12-12T10:00:00+09:00",
           "closesAt": "2027-01-20T18:00:00+09:00",
-          "url": "https://eplus.jp/sf/detail/2833420001"
+          "url": "https://t.pia.jp/pia/event/event.do?eventCd=2640012"
         }
       ]
     }
