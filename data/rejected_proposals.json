@@ -378,5 +378,26 @@
     "url": "https://project-nyx.com/",
     "rejectedAt": "2026-12-28",
     "decidedBy": "user"
+  },
+  {
+    "title": "明治座『ステージ』",
+    "dates": "2027/1/30(土)〜2/7(日)",
+    "url": "https://www.meijiza.co.jp/info/2027/2027_02_01/",
+    "rejectedAt": "2027-01-02",
+    "decidedBy": "user"
+  },
+  {
+    "title": "ゴジゲン第21回公演『ユリちゃんビヨンド』",
+    "dates": "2027/2/3(水)〜2/21(日)",
+    "url": "https://5-jigen.com/2026/10/15/%E7%AC%AC21%E5%9B%9E%E5%85%AC%E6%BC%94%E3%80%8C%E3%83%A6%E3%83%AA%E3%81%A1%E3%82%83%E3%82%93%E3%83%93%E3%83%A8%E3%83%B3%E3%83%89%E3%80%8D/",
+    "rejectedAt": "2027-01-02",
+    "decidedBy": "user"
+  },
+  {
+    "title": "散歩道楽『うすぼんやりと幸せだ』",
+    "dates": "2027/2/16(火)〜2/21(日)",
+    "url": "https://r7ticket.jp/usubonyari",
+    "rejectedAt": "2027-01-02",
+    "decidedBy": "user"
   }
 ]
